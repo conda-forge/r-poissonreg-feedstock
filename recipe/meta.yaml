@@ -3,7 +3,7 @@
 
 package:
   name: r-poissonreg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 04eeaf48b9c83e7e52b9a5390fb6251a7948621ce5cf19ee9220e136f1ebbf86
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
